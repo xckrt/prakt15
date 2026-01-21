@@ -1,0 +1,498 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|c:\\users\\xckrt\\source\\repos\\pr15.2\\pages\\productpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|solutionrelative:pages\\productpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|c:\\users\\xckrt\\source\\repos\\pr15.2\\pages\\productpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|solutionrelative:pages\\productpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|c:\\users\\xckrt\\source\\repos\\pr15.2\\service\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|solutionrelative:service\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|c:\\users\\xckrt\\source\\repos\\pr15.2\\models\\wpf15context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|solutionrelative:models\\wpf15context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|c:\\users\\xckrt\\source\\repos\\pr15.2\\models\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|solutionrelative:models\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|c:\\users\\xckrt\\source\\repos\\pr15.2\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|c:\\users\\xckrt\\source\\repos\\pr15.2\\pages\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|solutionrelative:pages\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|c:\\users\\xckrt\\source\\repos\\pr15.2\\pages\\tagpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|solutionrelative:pages\\tagpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|c:\\users\\xckrt\\source\\repos\\pr15.2\\pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|solutionrelative:pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|c:\\users\\xckrt\\source\\repos\\pr15.2\\pages\\edittagpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|solutionrelative:pages\\edittagpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|c:\\users\\xckrt\\source\\repos\\pr15.2\\pages\\editcategorypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|solutionrelative:pages\\editcategorypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|c:\\users\\xckrt\\source\\repos\\pr15.2\\pages\\editbrandpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|solutionrelative:pages\\editbrandpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|c:\\users\\xckrt\\source\\repos\\pr15.2\\pages\\brandpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|solutionrelative:pages\\brandpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|c:\\users\\xckrt\\source\\repos\\pr15.2\\pages\\categorypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|solutionrelative:pages\\categorypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|c:\\users\\xckrt\\source\\repos\\pr15.2\\pages\\addtagtoproductpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|solutionrelative:pages\\addtagtoproductpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|c:\\users\\xckrt\\source\\repos\\pr15.2\\pages\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|solutionrelative:pages\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|c:\\users\\xckrt\\source\\repos\\pr15.2\\models\\tag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|solutionrelative:models\\tag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|c:\\users\\xckrt\\source\\repos\\pr15.2\\service\\dbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|solutionrelative:service\\dbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|c:\\users\\xckrt\\source\\repos\\pr15.2\\service\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|solutionrelative:service\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|c:\\users\\xckrt\\source\\repos\\pr15.2\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|c:\\users\\xckrt\\source\\repos\\pr15.2\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|solutionrelative:models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|c:\\users\\xckrt\\source\\repos\\pr15.2\\pages\\brandpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|solutionrelative:pages\\brandpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|c:\\users\\xckrt\\source\\repos\\pr15.2\\pages\\categorypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|solutionrelative:pages\\categorypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|c:\\users\\xckrt\\source\\repos\\pr15.2\\service\\brandservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|solutionrelative:service\\brandservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|c:\\users\\xckrt\\source\\repos\\pr15.2\\models\\brand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|solutionrelative:models\\brand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|c:\\users\\xckrt\\source\\repos\\pr15.2\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|c:\\users\\xckrt\\source\\repos\\pr15.2\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06FA4EB3-06EF-4982-97E9-731935FDB3E9}|pr15.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Wpf15Context.cs",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Models\\Wpf15Context.cs",
+              "RelativeDocumentMoniker": "Models\\Wpf15Context.cs",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Models\\Wpf15Context.cs",
+              "RelativeToolTip": "Models\\Wpf15Context.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAiwFYAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T03:55:30.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EditCategoryPage.xaml",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Pages\\EditCategoryPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\EditCategoryPage.xaml",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Pages\\EditCategoryPage.xaml",
+              "RelativeToolTip": "Pages\\EditCategoryPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-13T03:49:31.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Context.cs",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Models\\Context.cs",
+              "RelativeDocumentMoniker": "Models\\Context.cs",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Models\\Context.cs",
+              "RelativeToolTip": "Models\\Context.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAAwFYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T03:49:41.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BrandPage.xaml",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Pages\\BrandPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\BrandPage.xaml",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Pages\\BrandPage.xaml",
+              "RelativeToolTip": "Pages\\BrandPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-13T03:49:31.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Pages\\ProductPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\ProductPage.xaml.cs",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Pages\\ProductPage.xaml.cs",
+              "RelativeToolTip": "Pages\\ProductPage.xaml.cs",
+              "ViewState": "AgIAAMMAAAAAAAAAAAAAANMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T05:13:04.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductPage.xaml",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Pages\\ProductPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\ProductPage.xaml",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Pages\\ProductPage.xaml",
+              "RelativeToolTip": "Pages\\ProductPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-13T03:49:31.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Service\\ProductService.cs",
+              "RelativeDocumentMoniker": "Service\\ProductService.cs",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Service\\ProductService.cs",
+              "RelativeToolTip": "Service\\ProductService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowCMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T04:55:07.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAADwvxEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T03:52:15.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TagPage.xaml",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Pages\\TagPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\TagPage.xaml",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Pages\\TagPage.xaml",
+              "RelativeToolTip": "Pages\\TagPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-13T03:49:31.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EditBrandPage.xaml",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Pages\\EditBrandPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\EditBrandPage.xaml",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Pages\\EditBrandPage.xaml",
+              "RelativeToolTip": "Pages\\EditBrandPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-13T03:49:31.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Pages\\MainPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Pages\\MainPage.xaml",
+              "RelativeToolTip": "Pages\\MainPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-13T03:49:31.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LogInPage.xaml",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Pages\\LogInPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\LogInPage.xaml",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Pages\\LogInPage.xaml",
+              "RelativeToolTip": "Pages\\LogInPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-13T03:49:31.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EditTagPage.xaml",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Pages\\EditTagPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\EditTagPage.xaml",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Pages\\EditTagPage.xaml",
+              "RelativeToolTip": "Pages\\EditTagPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-13T03:49:31.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CategoryPage.xaml",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Pages\\CategoryPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\CategoryPage.xaml",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Pages\\CategoryPage.xaml",
+              "RelativeToolTip": "Pages\\CategoryPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-13T03:49:31.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AddTagToProductPage.xaml",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Pages\\AddTagToProductPage.xaml",
+              "RelativeDocumentMoniker": "Pages\\AddTagToProductPage.xaml",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Pages\\AddTagToProductPage.xaml",
+              "RelativeToolTip": "Pages\\AddTagToProductPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-13T03:49:31.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Pages\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Pages\\MainPage.xaml.cs",
+              "RelativeToolTip": "Pages\\MainPage.xaml.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAADwv5UAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T04:56:37.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Tag.cs",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Models\\Tag.cs",
+              "RelativeDocumentMoniker": "Models\\Tag.cs",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Models\\Tag.cs",
+              "RelativeToolTip": "Models\\Tag.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T05:06:13.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Service\\CategoryService.cs",
+              "RelativeDocumentMoniker": "Service\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Service\\CategoryService.cs",
+              "RelativeToolTip": "Service\\CategoryService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAqwCoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T03:49:31.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-21T04:52:26.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DBService.cs",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Service\\DBService.cs",
+              "RelativeDocumentMoniker": "Service\\DBService.cs",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Service\\DBService.cs",
+              "RelativeToolTip": "Service\\DBService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T03:49:38.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "BrandPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Pages\\BrandPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\BrandPage.xaml.cs",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Pages\\BrandPage.xaml.cs",
+              "RelativeToolTip": "Pages\\BrandPage.xaml.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAiwDUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T03:49:31.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Brand.cs",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Models\\Brand.cs",
+              "RelativeDocumentMoniker": "Models\\Brand.cs",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Models\\Brand.cs",
+              "RelativeToolTip": "Models\\Brand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T03:49:31.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Models\\Category.cs",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Models\\Category.cs",
+              "RelativeToolTip": "Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T03:49:31.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "BrandService.cs",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Service\\BrandService.cs",
+              "RelativeDocumentMoniker": "Service\\BrandService.cs",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Service\\BrandService.cs",
+              "RelativeToolTip": "Service\\BrandService.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAIBJwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T03:49:31.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CategoryPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Pages\\CategoryPage.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\CategoryPage.xaml.cs",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\Pages\\CategoryPage.xaml.cs",
+              "RelativeToolTip": "Pages\\CategoryPage.xaml.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAQwDkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T03:49:31.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T03:49:31.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\pr15.2\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-13T03:49:31.774Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

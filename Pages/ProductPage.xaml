@@ -1,0 +1,179 @@
+﻿<Page x:Class="pr15.Pages.ProductPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:pr15.Pages"
+      xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+      mc:Ignorable="d" 
+      d:DesignHeight="600" d:DesignWidth="900"
+      Title="Продукт">
+
+    <Page.Resources>
+        <local:Converter3 x:Key="g2"/>
+    </Page.Resources>
+
+    <Grid Background="{DynamicResource MaterialDesignPaper}">
+        <ScrollViewer VerticalScrollBarVisibility="Auto">
+            <materialDesign:Card Width="600" 
+                                 VerticalAlignment="Center" 
+                                 HorizontalAlignment="Center" 
+                                 Padding="25"
+                                 UniformCornerRadius="10"
+                                 Margin="0,20">
+
+                <StackPanel>
+                    <StackPanel Orientation="Horizontal" Margin="0,0,0,25">
+                        <materialDesign:PackIcon Kind="PackageVariantClosed" 
+                                                 Width="30" Height="30" 
+                                                 VerticalAlignment="Center" 
+                                                 Foreground="{DynamicResource PrimaryHueMidBrush}"/>
+                        <TextBlock Text="Карточка товара" 
+                                   Style="{StaticResource MaterialDesignHeadline5TextBlock}" 
+                                   Margin="15,0,0,0" 
+                                   VerticalAlignment="Center"/>
+                    </StackPanel>
+
+                    <TextBox x:Name="login"
+                             Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                             materialDesign:HintAssist.Hint="Название товара"
+                             FontSize="16"
+                             Margin="0,0,0,20">
+                        <TextBox.Text>
+                            <Binding Path="_student.Name" UpdateSourceTrigger="PropertyChanged">
+                                <Binding.ValidationRules>
+                                    <local:IsNotEmpty/>
+                                </Binding.ValidationRules>
+                            </Binding>
+                        </TextBox.Text>
+                    </TextBox>
+
+                    <TextBox x:Name="t2"
+                             Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                             materialDesign:HintAssist.Hint="Описание"
+                             AcceptsReturn="True"
+                             TextWrapping="Wrap"
+                             Height="60"
+                             VerticalScrollBarVisibility="Auto"
+                             Margin="0,0,0,20">
+                        <TextBox.Text>
+                            <Binding Path="_student.Description" UpdateSourceTrigger="PropertyChanged">
+                                <Binding.ValidationRules>
+                                    <local:IsNotEmpty/>
+                                </Binding.ValidationRules>
+                            </Binding>
+                        </TextBox.Text>
+                    </TextBox>
+
+                    <Grid Margin="0,0,0,20">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="20"/>
+                            <ColumnDefinition Width="*"/>
+                        </Grid.ColumnDefinitions>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                        </Grid.RowDefinitions>
+
+                        <ComboBox Grid.Row="0" Grid.Column="0"
+                                  x:Name="c1"
+                                  ItemsSource="{Binding categoryService.Users}"
+                                  SelectedItem="{Binding _student.Category}"
+                                  DisplayMemberPath="Name"
+                                  Style="{StaticResource MaterialDesignFloatingHintComboBox}"
+                                  materialDesign:HintAssist.Hint="Категория"
+                                  Margin="0,0,0,20"/>
+
+                        <ComboBox Grid.Row="0" Grid.Column="2"
+                                  x:Name="c2"
+                                  ItemsSource="{Binding brandService.Users}"
+                                  SelectedItem="{Binding _student.Brand}"
+                                  DisplayMemberPath="Name"
+                                  Style="{StaticResource MaterialDesignFloatingHintComboBox}"
+                                  materialDesign:HintAssist.Hint="Бренд"
+                                  Margin="0,0,0,20"/>
+
+                        <TextBox Grid.Row="1" Grid.Column="0"
+                                 x:Name="email"
+                                 Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                                 materialDesign:HintAssist.Hint="Цена"
+                                 Margin="0,0,0,20">
+                            <TextBox.Text>
+                                <Binding Path="_student.Price" UpdateSourceTrigger="PropertyChanged">
+                                    <Binding.ValidationRules>
+                                        <local:IsPriceCorrect/>
+                                    </Binding.ValidationRules>
+                                </Binding>
+                            </TextBox.Text>
+                        </TextBox>
+
+                        <TextBox Grid.Row="1" Grid.Column="2"
+                                 x:Name="password"
+                                 Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                                 materialDesign:HintAssist.Hint="Остаток на складе"
+                                 Margin="0,0,0,20">
+                            <TextBox.Text>
+                                <Binding Path="_student.Stock" UpdateSourceTrigger="PropertyChanged">
+                                    <Binding.ValidationRules>
+                                        <local:IsStockCorrect/>
+                                    </Binding.ValidationRules>
+                                </Binding>
+                            </TextBox.Text>
+                        </TextBox>
+
+                        <TextBox Grid.Row="2" Grid.Column="0"
+                                 x:Name="password1"
+                                 Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+                                 materialDesign:HintAssist.Hint="Рейтинг (0-5)"
+                                 Margin="0,0,0,20">
+                            <TextBox.Text>
+                                <Binding Path="_student.Rating" UpdateSourceTrigger="PropertyChanged">
+                                    <Binding.ValidationRules>
+                                        <local:IsRatingCorrect/>
+                                    </Binding.ValidationRules>
+                                </Binding>
+                            </TextBox.Text>
+                        </TextBox>
+
+                        <DatePicker Grid.Row="2" Grid.Column="2"
+                                    x:Name="date"
+                                    Style="{StaticResource MaterialDesignFloatingHintDatePicker}"
+                                    materialDesign:HintAssist.Hint="Дата добавления">
+                            <DatePicker.SelectedDate>
+                                <Binding Path="_student.CreatedAt" Converter="{StaticResource g2}" UpdateSourceTrigger="PropertyChanged">
+                                    <Binding.ValidationRules>
+                                    </Binding.ValidationRules>
+                                </Binding>
+                            </DatePicker.SelectedDate>
+                        </DatePicker>
+                    </Grid>
+
+                    <Grid Margin="0,20,0,0">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="Auto"/>
+                        </Grid.ColumnDefinitions>
+
+                        <Button Grid.Column="0" 
+                                Click="Button_Click" 
+                                Content="Назад" 
+                                Style="{StaticResource MaterialDesignOutlinedButton}"/>
+
+                        <Button Grid.Column="2" 
+                                Click="save" 
+                                Style="{StaticResource MaterialDesignRaisedButton}"
+                                ToolTip="Сохранить изменения в базу данных">
+                            <StackPanel Orientation="Horizontal">
+                                <materialDesign:PackIcon Kind="ContentSave" Margin="0,0,8,0" VerticalAlignment="Center"/>
+                                <TextBlock Text="Сохранить"/>
+                            </StackPanel>
+                        </Button>
+                    </Grid>
+                </StackPanel>
+            </materialDesign:Card>
+        </ScrollViewer>
+    </Grid>
+</Page>
